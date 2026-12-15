@@ -1,6 +1,6 @@
 # Trapped-ion quantum simulation of (1+1)D SU(2) lattice gauge theory via loop-string-hadron formulation
 
-This repository accompanies the manuscript of the same title. It contains LSH circuit construction code, archived measurement counts, noiseless reference data, and notebooks for reproducing the numerical results. The figure numbers below refer to manuscript v14.
+This repository accompanies the manuscript of the same title. It contains LSH circuit construction code, archived measurement counts, noiseless reference data, and notebooks for reproducing the numerical results. The figure numbers below refer to the first version of the manuscript ([arXiv:2610.24091v1](https://arxiv.org/abs/2610.24091v1)).
 
 ## Reproducing the results
 
