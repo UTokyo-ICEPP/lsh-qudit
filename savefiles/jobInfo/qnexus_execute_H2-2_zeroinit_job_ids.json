@@ -1,0 +1,44 @@
+[
+  {
+    "n_full": 0,
+    "execute_job_id": "6b45d3e6-2996-45d9-a9bb-4e95aa1c29a3",
+    "execute_job_name": "execution-initfull-zeroinit-1step-2026_05_19-18-08-06",
+    "circuit_name": "test-initfull-zeroinit-1step-2026_05_19-18-08-06",
+    "shots": 150
+  },
+  {
+    "n_full": 1,
+    "execute_job_id": "7ffc43f3-53f1-45b7-9b29-f806908455af",
+    "execute_job_name": "execution-initfull-zeroinit-2step-2026_05_19-18-08-15",
+    "circuit_name": "test-initfull-zeroinit-2step-2026_05_19-18-08-15",
+    "shots": 180
+  },
+  {
+    "n_full": 2,
+    "execute_job_id": "48bda2c5-1271-4321-8f19-116210a73964",
+    "execute_job_name": "execution-initfull-zeroinit-3step-2026_05_19-18-08-27",
+    "circuit_name": "test-initfull-zeroinit-3step-2026_05_19-18-08-27",
+    "shots": 240
+  },
+  {
+    "n_full": 3,
+    "execute_job_id": "e0f24c27-7216-4e07-a717-1d47915af381",
+    "execute_job_name": "execution-initfull-zeroinit-4step-2026_05_19-18-08-39",
+    "circuit_name": "test-initfull-zeroinit-4step-2026_05_19-18-08-39",
+    "shots": 320
+  },
+  {
+    "n_full": 4,
+    "execute_job_id": "80208877-5986-44cc-bc92-1d4399d4490b",
+    "execute_job_name": "execution-initfull-zeroinit-5step-2026_05_19-18-09-14",
+    "circuit_name": "test-initfull-zeroinit-5step-2026_05_19-18-09-14",
+    "shots": 420
+  },
+  {
+    "n_full": 5,
+    "execute_job_id": "450dc8c0-3e41-411b-afe9-093980cdd719",
+    "execute_job_name": "execution-initfull-zeroinit-6step-2026_05_19-18-09-32",
+    "circuit_name": "test-initfull-zeroinit-6step-2026_05_19-18-09-32",
+    "shots": 540
+  }
+]
