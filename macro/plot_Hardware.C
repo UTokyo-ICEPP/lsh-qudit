@@ -457,7 +457,7 @@ int plot_Hardware(void){
     TLegend *legend = panel==0 ? new TLegend(0.20,0.20,0.20+0.4,0.20+0.18)
                                 : new TLegend(0.20,0.72,0.20+0.4,0.72+0.18);
     legend->SetBorderSize(0);
-    legend->SetTextSize(0.032);
+    legend->SetTextSize(0.04);
     for(int m=0; m<nSeries; m++){
       graphs[m] = new TGraphErrors(nPoints);
       graphs[m]->SetLineColor(rmsColors[m]);
